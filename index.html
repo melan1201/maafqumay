@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            overflow: hidden;
+        }
+
+        /* ========================== HALAMAN PERTAMA ========================== */
+        #landing {
+            width: 100%;
+            height: 100vh;
+            background: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            text-align: center;
+            transition: 1s;
+        }
+
+        #landing h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            color: #111;
+        }
+
+        .mail {
+            font-size: 80px;
+            margin: 20px 0;
+            animation: float 2.5s ease-in-out infinite;
+        }
+
+        #landing p {
+            font-family: 'Caveat', cursive;
+            font-size: 1.8rem;
+            color: #777;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* ========================== HALAMAN SURAT ========================== */
+        #letter {
+            position: absolute;
+            inset: 0;
+            background: #c51f37;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-y: auto;
+            padding: 60px 25px;
+            opacity: 0;
+            visibility: hidden;
+            transition: 1s;
+        }
+
+        #letter.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* FOTO KENANGAN */
+        .extra-photo {
+            position: absolute;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+            opacity: .9;
+        }
+
+        /* FOTO UTAMA */
+        .photo {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            position: relative;
+            z-index: 10;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+        }
+
+        .name {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .message {
+            max-width: 700px;
+            text-align: left;
+            font-family: 'Caveat', cursive;
+            font-size: 1.2rem;
+            line-height: 1.25;
+            position: relative;
+            z-index: 10;
+            padding-bottom: 80px;
+        }
+    </style>
+</head>
+
+<body> <!-- HALAMAN AWAL -->
+    <section id="landing" onclick="openLetter()">
+        <h1>hey babe</h1>
+        <div class="mail">💌</div>
+        <p>you've got new emails</p>
+    </section> <!-- HALAMAN KEDUA -->
+    <section id="letter"> <!-- FOTO KENANGAN --> <img src="1.jpeg" class="extra-photo"
+            style=" width:120px; height:140px; top:50px; left:25px; transform:rotate(-12deg);"> <img src="2.jpeg"
+            class="extra-photo" style=" width:100px; height:130px; top:120px; right:30px; transform:rotate(10deg);">
+        <img src="3.jpeg" class="extra-photo"
+            style=" width:130px; height:110px; top:400px; left:40px; transform:rotate(-8deg);"> <img src="4.jpeg"
+            class="extra-photo" style=" width:120px; height:140px; top:550px; right:40px; transform:rotate(8deg);"> <img
+            src="5.jpeg" class="extra-photo"
+            style=" width:120px; height:140px; top:650px; left:40px; transform:rotate(8deg);"> <!-- FOTO UTAMA --> <img
+            src="cry.jpeg" class="photo">
+        <div class="name"> Sorry Babe 💧 </div>
+        <div class="message"> qumay, <br><br> i'm sorry for everything, karna aku udah bikin qumay kesel, tadi pagi aku
+            malah ngejek padahal qumay ga tidur buat masuk kdu tapi aku malah becanda, dan aku ga ngebujuk qumay sama
+            sekali, terus aku motong omongan qumay tadi, dan aku malah diem aja. <br><br> jujur aku juga ga pengen diem
+            tapi aku gatau harus ngomong apa buat ngebujuk qumay, aku udah mikirin semuanya tapi kek adiajdiuwagduygdw
+            <br><br> maaf sayang, aku ga bermaksud buat bikin qumay kesel <br><br> thank you for staying, thank you for
+            understanding me, even when i'm difficult to understand. <br><br> i appreciate every little thing you do,
+            every effort, every moment, and every memory we've made together. <br><br> if i could go back and fix the
+            moments that hurt you, i would. <br><br> but all i can do now is try to become better. <br><br> i hope you
+            know how important you are to me. <br><br> thank you for being here. <br><br> i love you. 🤍 </div>
+    </section>
+    <script> function openLetter() { document.getElementById("landing").style.opacity = "0"; setTimeout(() => { document.getElementById("landing").style.display = "none"; document.getElementById("letter").classList.add("show"); }, 600); } </script>
+</body>
+
+</html>
